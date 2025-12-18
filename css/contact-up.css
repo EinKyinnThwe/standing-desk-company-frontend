@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+section {
+    float: left;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    background: url(../image/contact-up-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom: 3%;
+}
+
+.registionContainer {
+    margin-top: 5%;
+    margin-left: 15%;
+    margin-right: 15%;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: inset -2px 2px 2px whitesmoke;
+}
+
+.form-title {
+    font-size: 26px;
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: 6px;
+    color: rgb(75, 110, 32);
+    text-shadow: 2px 2px 2px black;
+    border-bottom: solid 1px whitesmoke;
+}
+
+.main-user-info {
+    padding: 1rem;
+}
+
+.user-input-box {
+    float: left;
+    width: 50%;
+    padding: 1rem;
+}
+
+.user-input-box label {
+    width: 95%;
+    color: rgb(239, 210, 210);
+    font-size: 15px;
+    font-weight: 400;
+    margin: 5% 0;
+}
+
+.user-input-box input {
+    height: 20%;
+    width: 100%;
+    border-radius: 7px;
+    outline: none;
+    border:  1px solid grey;
+    padding: .7rem;
+}
+
+.gender-title {
+    color: whitesmoke;
+    font-size: 20px;
+    margin: 5% 0 5% 4%;
+    font-weight: 600;
+    border-bottom: 1px solid whitesmoke;
+}
+
+.gender-category {
+    margin: 5% 0 5% 4%;
+    color: whitesmoke;
+}
+
+.gender-category label {
+    padding: 0 0.1rem 0 .2rem;
+}
+
+.gender-category label, .gender-category input, .form-submit-btn input {
+    cursor: pointer;
+}
+
+.form-submit-btn {
+    margin-top: 4%;
+}
+
+.form-submit-btn input {
+    display: block;
+    width: 100%;
+    margin-top: 5%;
+    padding: 1.5%;
+    border: none;
+    border-radius: 3px;
+    color: whitesmoke;
+    background: rgb(25, 131, 160);
+}
+
+.form-submit-btn input:hover {
+    background: rgb(2, 52, 66);
+    color: red;
+}
+
+.contactInfoContainer {
+    float: left;
+    width: 45%;
+    background-color: rgba(0, 0, 0, 0.635);
+    border-radius: 1rem;
+    border-bottom: 1px solid wheat;
+    color: whitesmoke;
+    padding: 3%;
+    margin: 5% 0 5% 5%;
+}
+
+.contactInfoContainer .contactInfoAboutMe i {
+    margin: 3%;
+}
+
+.contactInfoContainer .contactInfoAboutMe p{
+    display: inline;
+    margin-left: 3%;
+    padding: 1rem;
+}
+
+.contactInfoContainer .contactInfoIcon i{
+   border-radius: 50%;
+   margin-left: 4%;
+   color: whitesmoke;
+   padding: 1rem;
+}
+
+.mapContainer iframe{
+    width: 25%;
+    margin: 8% 0 5% 7%;
+    border-radius: 1rem;
+}
+
+
+@media(max-width: 600px) {
+    .registionContainer {
+        min-width: 280px;
+    }
+
+    .user-input-box {
+        margin-bottom: 5%;
+        width: 100%;
+    }
+
+    .gender-category {
+        float: left;
+        width: 100%;
+    }
+
+    .main-user-info {
+        min-height: 380px;
+        overflow: auto;
+    }
+
+}
+

@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    opacity: 1;
+    background-color: rgb(1, 33, 42);
+}
+
+ul{
+    text-decoration: none;
+    background-color: rgb(1, 33, 42);
+}
+ul li{
+    display: inline-block;
+    position: relative;
+}
+ul li a{
+    display: block;
+    padding: 1.5rem 1.3rem;
+    color: skyblue;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+ul li .dropdown{
+    width: 100%;
+    background-color: rgb(1, 33, 42);
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+ul li .dropdown a{
+    font-size: 1rem;
+}
+ul li a:hover{
+   color: whitesmoke;
+}
+
+ul li:hover ul.dropdown{
+    display: block;
+}
+
+footer {
+    width: 100%;
+    background-color: rgb(1, 33, 42);
+}
+
+.footerContainer {
+    width: 100%;
+}
+
+.socialIcons {
+    padding: 1rem;
+    margin-left: 30%;
+}
+
+.socialIcons a {
+    text-decoration: none;
+    background-color: whitesmoke;
+    padding: 1%;
+    margin-left: 2%;
+    border-radius: 50%;
+    color: black;
+}
+
+.socialIcons a:hover {
+    background-color: rgb(1, 33, 42);
+    color: whitesmoke;
+    transition: .5s;
+}
+
+.footerNav {
+    width: 70%;
+    margin-left: 20%;
+}
+
+.footerNav ul li a {
+    color: skyblue;
+    text-decoration: none;
+    opacity: .7;
+    transition: .5s;
+    text-align: center;
+}
+
+.footerNav ul li a {
+    opacity: 1;
+}
+
+.footerButtom {
+    background-color: black;
+}
+
+.footerButtom p {
+    color: whitesmoke;
+    padding: 1%;
+    text-align: center;
+}
+
+.designer {
+    opacity: .7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+

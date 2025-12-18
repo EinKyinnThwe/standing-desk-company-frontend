@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.heightAdjustableStandingDeskHeader {
+    text-align: center;
+    color: rgba(0, 0, 0, 0.683);
+    font-size: 2rem;
+    margin: 5% 0;
+}
+
+.heightAdjustableStandingDeskParentContainer {
+    width: 90%;
+    margin-left: 5%;
+}
+
+.heightAdjustableStandingDeskChildContainer {
+    float: left;
+    width: 30%;
+    height: 100vh;
+    border: 2px solid rgba(0, 0, 0, 0.064);
+    border-radius: 1rem;
+    margin-left: 2%;
+    margin-bottom: 3%;
+}
+
+.heightAdjustableStandingDeskChildText {
+    background: rgba(0, 0, 0, 0.737);
+    padding: 1rem;
+    color: whitesmoke;
+    text-align: center;
+    border-radius: 1rem;
+    margin: 1%;
+}
+
+.heightAdjustableStandingDeskChildImage{
+    width: 97%;
+    border: 1px solid rgba(0, 0, 0, 0.064);
+    padding: 1%;
+}
+
+.heightAdjustableStandingDeskChildRatting {
+    color: rgba(255, 149, 0, 0.774);
+    padding: .5rem;
+    text-align: center;
+}
+
+.heightAdjustableStandingDeskChildDescription {
+    color: rgba(0, 0, 0, 0.683);
+    margin-left: 2%;
+    text-align: justify;
+}
+
+.heightAdjustableStandingDeskChildPrice {
+    color: rgba(0, 0, 0, 0.683);
+    padding: .5rem;
+    text-align: center;
+}
+
+.heightAdjustableStandingDeskChildAddToCart button {
+    float: right;
+    color: red;
+    font-size: medium;
+    padding: .5rem;
+    border: 2px solid rgba(0, 0, 0, 0.683);
+    border-style: inset;
+    border-radius: 1rem;
+    margin: 3% 5% 0 0;
+}
+
+.heightAdjustableStandingDeskChildAddToCart button:hover {
+    color: whitesmoke;
+    background-color: rgba(0, 0, 0, 0.683);
+}
+
+footer{
+    clear: left;
+}
+
+@media (max-width: 600px) {
+    .heightAdjustableStandingDeskHeader {
+        font-size: 1.5rem;
+    }
+
+    .heightAdjustableStandingDeskChildContainer{
+        width: 100%;
+    }
+
+    .heightAdjustableStandingDeskChildImage {
+        width: 60%;
+        padding: 1.5rem;
+        margin-left: 15%;
+    }
+}

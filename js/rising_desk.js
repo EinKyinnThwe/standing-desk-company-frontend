@@ -1,0 +1,56 @@
+/* Script for Data Adding to array */
+function addToCart(productName,imageUrl,price){
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    cart.push({productName,imageUrl,price});
+
+    localStorage.setItem('cart',JSON.stringify(cart));
+
+    alert("Product is added.");
+}
+
+/* Script for show added items in cart-container */
+function displayCart() {
+    const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalPrice = document.getElementById('total');
+
+    let total = 0;
+  
+    const groupedItems = {};
+  
+    cartItems.forEach(item => {
+        if (!groupedItems[item.productName]) {
+            groupedItems[item.productName] = {
+                quantity: 0,
+                price: 0,
+            };
+        }
+  
+        groupedItems[item.productName].quantity += 1;
+        groupedItems[item.productName].price += item.price;
+    });
+  
+    for (const productName in groupedItems) {
+        const item = groupedItems[productName];
+        const cartItem = document.createElement('div');
+        cartItem.classList.add('cart-item');
+        cartItem.innerHTML = `<img src="${cartItems.find(item => item.productName === productName).imageUrl}" alt="${productName} Image">
+        <div class="cart-item-details">
+            <p class="cart-item-name">${productName} (Qty: ${item.quantity})</p>
+            <p class="cart-item-price">$${item.price.toFixed(2)}</p>
+            </div>`;
+
+        cartContainer.appendChild(cartItem);
+
+        total += item.price; 
+    }
+  
+    // totalPrice.textContent = `$${total.toFixed(2)}`;//show total price 
+  }
+  
+  displayCart();
+
+  function clearCart(){
+    localStorage.removeItem('cart');
+    displayCart();
+  }

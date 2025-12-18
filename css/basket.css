@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* style for basket.html */
+
+.myCart {
+    margin-left: 5%;
+    margin-top: 3%;
+    color: rgb(2, 24, 40);
+}
+.cart-container{
+    background-color: rgb(177, 173, 173);
+    max-width: 80%;
+    margin-top: 3%;
+    margin-left: 7%;
+    border-radius: 0.5rem;
+    padding: 2%;
+}
+
+.totalContainer .cartContainerTotal{
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    border-top: 2px solid black;
+    font-size: larger;
+}
+
+.clear-button{
+    width: fit-content;
+    padding: 1%;
+    border: 2px solid rgb(1, 33, 42);
+    border-style: inset;
+    font-size: 1rem;
+    color: rgb(239, 36, 36);
+    border-radius: 0.5rem;
+    display: inline-block;
+    margin-left: 85%;
+    cursor: pointer;
+}
+
+.clear-button:hover{
+    background-color: rgb(1, 33, 42);
+    color: whitesmoke;
+}
+
+
+/* style for cart items */
+.cart-item{
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.1rem;
+    padding: 0.1rem;
+    border-bottom: 0.1rem solid whitesmoke;
+}
+
+.cart-item img{
+    max-width: 5rem;
+    height: auto;
+    margin-right: 0.2rem;
+
+}
+
+.cart-item-name{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.cart-item-price{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0;
+}
